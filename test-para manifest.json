@@ -1,0 +1,1735 @@
+{
+	"spaceById": {
+		"id": 2,
+		"name": "Space HQ",
+		"areas": [
+			{
+				"id": 20,
+				"name": "Room 1",
+				"description": "Room",
+				"area_id": "R1",
+				"parents": [],
+				"space_path": "./",
+				"ip": "0.0.0.0",
+				"type": "FLAT",
+				"height": 1920,
+				"width": 1080,
+				"floor_percentage": 0,
+				"region_of_interest": {},
+				"capacity": 5,
+				"status_caption": null,
+				"thumbnail": null,
+				"last_status_update": null,
+				"last_experience": null,
+				"last_ubiapp": null
+			},
+			{
+				"id": 4,
+				"name": "Town Hall",
+				"description": "Town Hall space",
+				"area_id": 2,
+				"parents": [],
+				"space_path": "0.0.0.0",
+				"ip": "0.0.0.0",
+				"type": "DEFAULT",
+				"height": 2160,
+				"width": 7680,
+				"floor_percentage": 0,
+				"region_of_interest": [
+					{
+						"x": "20%",
+						"y:": "20%",
+						"width": "30%",
+						"height": "10%"
+					}
+				],
+				"capacity": 30,
+				"status_caption": "https://saubicontent.blob.core.windows.net/spaces/space-2/area-4/status/visualization.jpeg?se=2025-11-20T15%3A19%3A14Z&sp=r&sv=2023-01-03&sr=b&sig=l3X3EQGPLPteYfnbtai3hWDRxLBdp8wZwsZsfufhhRQ%3D",
+				"thumbnail": null,
+				"last_status_update": "2024-09-26T18:31:12Z",
+				"last_experience": {
+					"id": 497,
+					"name": "exp qa"
+				},
+				"last_ubiapp": {
+					"id": 658,
+					"name": "Diseño 28/09/2023 11:33am Copia"
+				}
+			},
+			{
+				"id": 11,
+				"name": "Meeting Room",
+				"description": "This is a meeting room for Space Dev",
+				"area_id": "Meeting_Room",
+				"parents": [],
+				"space_path": "path",
+				"ip": "0.0.0.0",
+				"type": "FLAT",
+				"height": 1080,
+				"width": 1920,
+				"floor_percentage": 0,
+				"region_of_interest": {},
+				"capacity": 1,
+				"status_caption": "https://saubicontent.blob.core.windows.net/spaces/space-2/area-11/status/visualization.jpeg?se=2025-11-20T15%3A19%3A14Z&sp=r&sv=2023-01-03&sr=b&sig=fOt4EhAdjSbepm4n9GAH3gNzX4xI/MNzKvCHCI9ZAno%3D",
+				"thumbnail": null,
+				"last_status_update": "2025-01-16T18:11:11.333093Z",
+				"last_experience": {
+					"id": 567,
+					"name": "Test Experience Designer Widget"
+				},
+				"last_ubiapp": null
+			}
+		],
+		"local_server_address": "spacetest.ubicuity.space",
+		"thumbnail": "https://saubicontent.blob.core.windows.net/spaces/space-2/thumbnail/171106120521-mendoza-argentina.jpg?se=2025-11-20T15%3A19%3A14Z&sp=r&sv=2023-01-03&sr=b&sig=MdvtH2FRj1wwXNUFGIEvz6VQQlJeUUDbUJKPq5hYrfE%3D",
+		"capacity": 12,
+		"space_path": "https://spacetest.ubicuity.space",
+		"place_id": "",
+		"idle_experience": 2916,
+		"timezone": "UTC"
+	},
+	"designForm": {
+		"name": "test-para manifest",
+		"space": {
+			"id": 2,
+			"name": "Space HQ",
+			"areas": [
+				{
+					"id": 20,
+					"name": "Room 1",
+					"description": "Room",
+					"area_id": "R1",
+					"parents": [],
+					"space_path": "./",
+					"ip": "0.0.0.0",
+					"type": "FLAT",
+					"height": 1920,
+					"width": 1080,
+					"floor_percentage": 0,
+					"region_of_interest": {},
+					"capacity": 5,
+					"status_caption": null,
+					"thumbnail": null,
+					"last_status_update": null,
+					"last_experience": null,
+					"last_ubiapp": null
+				},
+				{
+					"id": 4,
+					"name": "Town Hall",
+					"description": "Town Hall space",
+					"area_id": 2,
+					"parents": [],
+					"space_path": "0.0.0.0",
+					"ip": "0.0.0.0",
+					"type": "DEFAULT",
+					"height": 2160,
+					"width": 7680,
+					"floor_percentage": 0,
+					"region_of_interest": [
+						{
+							"x": "20%",
+							"y:": "20%",
+							"width": "30%",
+							"height": "10%"
+						}
+					],
+					"capacity": 30,
+					"status_caption": "https://saubicontent.blob.core.windows.net/spaces/space-2/area-4/status/visualization.jpeg?se=2025-11-20T15%3A19%3A14Z&sp=r&sv=2023-01-03&sr=b&sig=l3X3EQGPLPteYfnbtai3hWDRxLBdp8wZwsZsfufhhRQ%3D",
+					"thumbnail": null,
+					"last_status_update": "2024-09-26T18:31:12Z",
+					"last_experience": {
+						"id": 497,
+						"name": "exp qa"
+					},
+					"last_ubiapp": {
+						"id": 658,
+						"name": "Diseño 28/09/2023 11:33am Copia"
+					}
+				},
+				{
+					"id": 11,
+					"name": "Meeting Room",
+					"description": "This is a meeting room for Space Dev",
+					"area_id": "Meeting_Room",
+					"parents": [],
+					"space_path": "path",
+					"ip": "0.0.0.0",
+					"type": "FLAT",
+					"height": 1080,
+					"width": 1920,
+					"floor_percentage": 0,
+					"region_of_interest": {},
+					"capacity": 1,
+					"status_caption": "https://saubicontent.blob.core.windows.net/spaces/space-2/area-11/status/visualization.jpeg?se=2025-11-20T15%3A19%3A14Z&sp=r&sv=2023-01-03&sr=b&sig=fOt4EhAdjSbepm4n9GAH3gNzX4xI/MNzKvCHCI9ZAno%3D",
+					"thumbnail": null,
+					"last_status_update": "2025-01-16T18:11:11.333093Z",
+					"last_experience": {
+						"id": 567,
+						"name": "Test Experience Designer Widget"
+					},
+					"last_ubiapp": null
+				}
+			],
+			"local_server_address": "spacetest.ubicuity.space",
+			"thumbnail": "https://saubicontent.blob.core.windows.net/spaces/space-2/thumbnail/171106120521-mendoza-argentina.jpg?se=2025-11-20T15%3A19%3A14Z&sp=r&sv=2023-01-03&sr=b&sig=MdvtH2FRj1wwXNUFGIEvz6VQQlJeUUDbUJKPq5hYrfE%3D",
+			"capacity": 12,
+			"space_path": "https://spacetest.ubicuity.space",
+			"place_id": "",
+			"idle_experience": 2916,
+			"timezone": "UTC"
+		},
+		"area": {
+			"id": 4,
+			"name": "Town Hall",
+			"description": "Town Hall space",
+			"area_id": 2,
+			"parents": [],
+			"space_path": "0.0.0.0",
+			"ip": "0.0.0.0",
+			"type": "DEFAULT",
+			"height": 2160,
+			"width": 7680,
+			"floor_percentage": 0,
+			"region_of_interest": [
+				{
+					"x": "20%",
+					"y:": "20%",
+					"width": "30%",
+					"height": "10%"
+				}
+			],
+			"capacity": 30,
+			"status_caption": "https://saubicontent.blob.core.windows.net/spaces/space-2/area-4/status/visualization.jpeg?se=2025-11-20T15%3A19%3A14Z&sp=r&sv=2023-01-03&sr=b&sig=l3X3EQGPLPteYfnbtai3hWDRxLBdp8wZwsZsfufhhRQ%3D",
+			"thumbnail": null,
+			"last_status_update": "2024-09-26T18:31:12Z",
+			"last_experience": {
+				"id": 497,
+				"name": "exp qa"
+			},
+			"last_ubiapp": {
+				"id": 658,
+				"name": "Diseño 28/09/2023 11:33am Copia"
+			}
+		},
+		"regionOfInterest": [
+			{
+				"x": "20%",
+				"y:": "20%",
+				"width": "30%",
+				"height": "10%"
+			}
+		]
+	},
+	"canvasConfig": {
+		"AAA-canvas": {
+			"name": "AAA-canvas",
+			"key": "AAA-canvas",
+			"componentsIdLetters": 0,
+			"width": 7680,
+			"height": 2160,
+			"zoom": 19,
+			"cssCodeValue": " #AAA-canvas-AAA-image {\n     top: 0%;\n     left: 0%;\n     width: 100.000%;\n     height: 100.000%;\n     transform: none;\n     user-select: none;\n     position: absolute;\n     z-index: 0;\n }",
+			"htmlCodeValue": "<div id=\"AAA-canvas-AAA-image\" data-x=\"0\" data-y=\"0\" data-element-id=\"AAA-canvas-AAA-image\">\n     <div style=\"height: 100%; width: 100%; position: relative;\"><img id=\"assetId_28162\" alt=\"amaze.gif\" style=\"width: 100%; height: 100%; box-sizing: border-box; object-fit: cover;\"></div>\n </div>",
+			"javascriptCodeValue": ""
+		},
+		"AAB-canvas": {
+			"name": "AAB-canvas",
+			"key": "AAB-canvas",
+			"componentsIdLetters": 0,
+			"width": 7680,
+			"height": 2160,
+			"zoom": 19,
+			"cssCodeValue": "#AAB-canvas-AAC-assetText {\n    top: 41.423%;\n    left: 7.244%;\n    width: 10.759%;\n    height: 11.452%;\n    transform: none;\n    user-select: none;\n    position: absolute;\n    overflow: hidden;\n    z-index: 1;\n    text-align: left;\n}\n\n#AAB-canvas-AAA-video {\n    top: 9.308%;\n    left: 4.290%;\n    width: 13.884%;\n    height: 24.951%;\n    transform: none;\n    user-select: none;\n    position: absolute;\n    z-index: 0;\n}\n\n#AAB-canvas-AAD-assetaudio {\n    top: 44.396%;\n    left: 33.758%;\n    width: 2.604%;\n    height: max-content;\n    transform: none;\n    user-select: none;\n    position: absolute;\n    z-index: 2;\n}",
+			"htmlCodeValue": "<div id=\"AAB-canvas-AAC-assetText\" data-x=\"0\" data-y=\"0\" data-element-id=\"AAB-canvas-AAC-assetText\">\n    <div style=\"height: 100%; width: 100%; position: relative;\"><span style=\"color: rgb(255, 0, 0); font-family: monospace; font-size: 160px; font-weight: normal; font-style: normal; text-decoration: none; text-align: left; white-space: pre-wrap;\">Un texto </span></div>\n</div>\n\n\n\n<div id=\"AAB-canvas-AAA-video\" data-x=\"0\" data-y=\"0\" data-element-id=\"AAB-canvas-AAA-video\">\n    <div style=\"height: 100%; width: 100%; position: relative;\"><video id=\"assetId_26822\" alt=\"2963870-uhd_3840_2160_25fps.mp4\" style=\"width: 100%; height: 100%; box-sizing: border-box; object-fit: cover;\"></video></div>\n</div>\n<div id=\"AAB-canvas-AAD-assetaudio\" data-x=\"0\" data-y=\"0\" data-element-id=\"AAB-canvas-AAD-assetaudio\">\n    <div style=\"height: 100%; width: 100%; position: relative;\">\n        <div class=\"\" style=\"width: 100%; height: 100%\"><audio id=\"assetId_27129\" style=\"width: 100%;\"></audio></div>\n    </div>\n</div>",
+			"javascriptCodeValue": ""
+		},
+		"AAC-canvas": {
+			"name": "AAC-canvas",
+			"key": "AAC-canvas",
+			"componentsIdLetters": 0,
+			"width": 7680,
+			"height": 2160,
+			"zoom": 19,
+			"cssCodeValue": "#AAC-canvas-AAA-ubiapp {\n    top: -0.244%;\n    left: -0.000%;\n    width: 21.519%;\n    height: 41.910%;\n    transform: none;\n    user-select: none;\n    position: absolute;\n    z-index: 0;\n}\n\n#AAC-canvas-AAB-ubiapp {\n    top: 42.934%;\n    left: 74.740%;\n    width: 25.288%;\n    height: 57.018%;\n    transform: none;\n    user-select: none;\n    position: absolute;\n    z-index: 1;\n}",
+			"htmlCodeValue": "<div id=\"AAC-canvas-AAA-ubiapp\" data-x=\"0\" data-y=\"0\" data-element-id=\"AAC-canvas-AAA-ubiapp\"><iframe id=\"widgetId_1803_AAC-canvas-AAA-ubiapp\" style=\"width: 100%; height: 100%; box-sizing: border-box; border: none;\" allowusermedia=\"true\" allow=\"camera;microphone\"></iframe></div>\n<div id=\"AAC-canvas-AAB-ubiapp\" data-x=\"0\" data-y=\"0\" data-element-id=\"AAC-canvas-AAB-ubiapp\"><iframe id=\"widgetId_1282_AAC-canvas-AAB-ubiapp\" style=\"width: 100%; height: 100%; box-sizing: border-box; border: none;\" allowusermedia=\"true\" allow=\"camera;microphone\"></iframe></div>",
+			"javascriptCodeValue": ""
+		}
+	},
+	"hasEditedCode": false,
+	"widgetsConfig": [
+		{
+			"componentKey": "AAC-canvas-AAA-ubiapp",
+			"ubiappId": 1803,
+			"widgetId": 959,
+			"find": "widgetId_1803_AAC-canvas-AAA-ubiapp",
+			"replace": "widgetId_959"
+		},
+		{
+			"componentKey": "AAC-canvas-AAB-ubiapp",
+			"ubiappId": 1282,
+			"widgetId": 960,
+			"find": "widgetId_1282_AAC-canvas-AAB-ubiapp",
+			"replace": "widgetId_960"
+		}
+	],
+	"triggersConfig": [
+		{
+			"id": 1,
+			"data": [
+				{
+					"label": "Select Element",
+					"options": [
+						{
+							"label": "Select asset from canvas",
+							"value": "Select asset from canvas"
+						},
+						{
+							"label": "AAA-canvas",
+							"value": "slide_1"
+						},
+						{
+							"label": "AAB-canvas",
+							"value": "slide_2"
+						},
+						{
+							"label": "AAC-canvas",
+							"value": "slide_3"
+						}
+					],
+					"selectedValue": "AAA-canvas",
+					"canvasId": "slide_1",
+					"input": "",
+					"selectedAssetId": "",
+					"selectedAssetType": ""
+				},
+				{
+					"label": "Choose condition",
+					"options": [
+						{
+							"label": "When click or touch",
+							"value": "When click or touch"
+						},
+						{
+							"label": "On keydown",
+							"value": "On keydown"
+						},
+						{
+							"label": "After x amount of seconds since canvas start",
+							"value": "After x amount of seconds since canvas start"
+						},
+						{
+							"label": "At a specific time",
+							"value": "At a specific time"
+						},
+						{
+							"label": "At canvas start",
+							"value": "At canvas start"
+						}
+					],
+					"selectedValue": "After x amount of seconds since canvas start",
+					"input": 5,
+					"selectedAssetId": "",
+					"selectedAssetType": ""
+				},
+				{
+					"label": "Pick Element",
+					"options": [
+						{
+							"label": "Select asset from canvas",
+							"value": "Select asset from canvas"
+						},
+						{
+							"label": "AAA-canvas",
+							"value": "slide_1"
+						},
+						{
+							"label": "AAB-canvas",
+							"value": "slide_2"
+						},
+						{
+							"label": "AAC-canvas",
+							"value": "slide_3"
+						}
+					],
+					"selectedValue": "AAB-canvas",
+					"canvasId": "slide_2",
+					"input": "",
+					"selectedAssetId": "",
+					"selectedAssetType": ""
+				},
+				{
+					"label": "Choose action",
+					"options": [
+						{
+							"label": "Go to canvas",
+							"value": "Go to canvas"
+						}
+					],
+					"selectedValue": "Go to canvas",
+					"input": "",
+					"selectedAssetId": "",
+					"selectedAssetType": ""
+				}
+			]
+		},
+		{
+			"id": 2,
+			"data": [
+				{
+					"label": "Select Element",
+					"options": [
+						{
+							"label": "Select asset from canvas",
+							"value": "Select asset from canvas"
+						},
+						{
+							"label": "AAA-canvas",
+							"value": "slide_1"
+						},
+						{
+							"label": "AAB-canvas",
+							"value": "slide_2"
+						},
+						{
+							"label": "AAC-canvas",
+							"value": "slide_3"
+						}
+					],
+					"selectedValue": "AAB-canvas",
+					"canvasId": "slide_2",
+					"input": "",
+					"selectedAssetId": "",
+					"selectedAssetType": ""
+				},
+				{
+					"label": "Choose condition",
+					"options": [
+						{
+							"label": "When click or touch",
+							"value": "When click or touch"
+						},
+						{
+							"label": "On keydown",
+							"value": "On keydown"
+						},
+						{
+							"label": "After x amount of seconds since canvas start",
+							"value": "After x amount of seconds since canvas start"
+						},
+						{
+							"label": "At a specific time",
+							"value": "At a specific time"
+						},
+						{
+							"label": "At canvas start",
+							"value": "At canvas start"
+						}
+					],
+					"selectedValue": "After x amount of seconds since canvas start",
+					"input": 5,
+					"selectedAssetId": "",
+					"selectedAssetType": ""
+				},
+				{
+					"label": "Pick Element",
+					"options": [
+						{
+							"label": "Select asset from canvas",
+							"value": "Select asset from canvas"
+						},
+						{
+							"label": "AAA-canvas",
+							"value": "slide_1"
+						},
+						{
+							"label": "AAB-canvas",
+							"value": "slide_2"
+						},
+						{
+							"label": "AAC-canvas",
+							"value": "slide_3"
+						}
+					],
+					"selectedValue": "AAC-canvas",
+					"canvasId": "slide_3",
+					"input": "",
+					"selectedAssetId": "",
+					"selectedAssetType": ""
+				},
+				{
+					"label": "Choose action",
+					"options": [
+						{
+							"label": "Go to canvas",
+							"value": "Go to canvas"
+						}
+					],
+					"selectedValue": "Go to canvas",
+					"input": "",
+					"selectedAssetId": "",
+					"selectedAssetType": ""
+				}
+			]
+		},
+		{
+			"id": 3,
+			"data": [
+				{
+					"label": "Select Element",
+					"options": [
+						{
+							"label": "Select asset from canvas",
+							"value": "Select asset from canvas"
+						},
+						{
+							"label": "AAA-canvas",
+							"value": "slide_1"
+						},
+						{
+							"label": "AAB-canvas",
+							"value": "slide_2"
+						},
+						{
+							"label": "AAC-canvas",
+							"value": "slide_3"
+						}
+					],
+					"selectedValue": "Logo Particles",
+					"selectedAssetId": "AAC-canvas-AAA-ubiapp",
+					"selectedAssetType": "ubiapp"
+				},
+				{
+					"label": "Choose condition",
+					"options": [
+						{
+							"label": "When click or touch",
+							"value": "When click or touch"
+						}
+					],
+					"selectedValue": "When click or touch",
+					"input": "",
+					"selectedAssetId": "",
+					"selectedAssetType": ""
+				},
+				{
+					"label": "Pick Element",
+					"options": [
+						{
+							"label": "Select asset from canvas",
+							"value": "Select asset from canvas"
+						},
+						{
+							"label": "AAA-canvas",
+							"value": "slide_1"
+						},
+						{
+							"label": "AAB-canvas",
+							"value": "slide_2"
+						},
+						{
+							"label": "AAC-canvas",
+							"value": "slide_3"
+						}
+					],
+					"selectedValue": "AAA-canvas",
+					"canvasId": "slide_1",
+					"input": "",
+					"selectedAssetId": "",
+					"selectedAssetType": ""
+				},
+				{
+					"label": "Choose action",
+					"options": [
+						{
+							"label": "Go to canvas",
+							"value": "Go to canvas"
+						}
+					],
+					"selectedValue": "Go to canvas",
+					"input": "",
+					"selectedAssetId": "",
+					"selectedAssetType": ""
+				}
+			]
+		}
+	],
+	"triggersJsCode": "\n(function goToSlideAfterDelayslide_2() {\n  const initialElement = document.querySelector(\"#slide_1\");\n  const targetElement = document.querySelector(\"#slide_2\");\n  const idToLookFor = \"#slide_1\";\n  let timerId = null;\n\n  const allSlides = Array.from(document.querySelectorAll(\".slide\"));\n\n  if (!initialElement || !targetElement) return;\n\n  function hideAllOtherSlides() {\n    allSlides.forEach(slide => {\n      if (slide !== targetElement) {\n        slide.style.display = \"none\";\n      }\n    });\n  }\n\n  function afterTimeout() {\n    if (timerId) {\n      clearTimeout(timerId);\n    }\n\n    timerId = setTimeout(function() {\n      hideAllOtherSlides();\n      targetElement.style.display = \"block\";\n    }, 5000);\n  }\n\n  \n  if (initialElement.style.display === 'block') {\n    afterTimeout();\n  }\n\n  const observer = new MutationObserver(function(mutations) {\n    mutations.forEach(function(mutation) {\n      if (mutation.target.id === idToLookFor.substring(1) && mutation.target.style.display === \"block\") {\n        afterTimeout();\n      } else {\n        if (timerId) {\n          clearTimeout(timerId);\n          timerId = null;\n        }\n      }\n    });\n  });\n\n  observer.observe(initialElement, { attributes: true, attributeFilter: ['style'] });\n})();\n\n(function goToSlideAfterDelayslide_3() {\n  const initialElement = document.querySelector(\"#slide_2\");\n  const targetElement = document.querySelector(\"#slide_3\");\n  const idToLookFor = \"#slide_2\";\n  let timerId = null;\n\n  const allSlides = Array.from(document.querySelectorAll(\".slide\"));\n\n  if (!initialElement || !targetElement) return;\n\n  function hideAllOtherSlides() {\n    allSlides.forEach(slide => {\n      if (slide !== targetElement) {\n        slide.style.display = \"none\";\n      }\n    });\n  }\n\n  function afterTimeout() {\n    if (timerId) {\n      clearTimeout(timerId);\n    }\n\n    timerId = setTimeout(function() {\n      hideAllOtherSlides();\n      targetElement.style.display = \"block\";\n    }, 5000);\n  }\n\n  \n  if (initialElement.style.display === 'block') {\n    afterTimeout();\n  }\n\n  const observer = new MutationObserver(function(mutations) {\n    mutations.forEach(function(mutation) {\n      if (mutation.target.id === idToLookFor.substring(1) && mutation.target.style.display === \"block\") {\n        afterTimeout();\n      } else {\n        if (timerId) {\n          clearTimeout(timerId);\n          timerId = null;\n        }\n      }\n    });\n  });\n\n  observer.observe(initialElement, { attributes: true, attributeFilter: ['style'] });\n})();\n\n(function goToSlideOnAssetClickAACcanvasAAAubiapp() {\n  const initialElement = document.querySelector(\"#AAC-canvas-AAA-ubiapp\");\n  const targetElement = document.querySelector(\"#slide_1\");\n\n  console.log(\"click\");\n  \n  const allSlides = Array.from(document.querySelectorAll(\".slide\"));\n\n  \n  if (!initialElement || !targetElement) return;\n\n  function hideAllOtherSlides() {\n    allSlides.forEach(slide => {\n      if (slide !== targetElement) {\n        slide.style.display = \"none\";\n      }\n    });\n  }\n\n  initialElement.addEventListener(\"click\", function navigateToSlide() {\n    hideAllOtherSlides();\n    targetElement.style.display = \"block\";\n  });\n})();\n",
+	"editedCodeFiles": [
+		{
+			"code": "",
+			"label": "script.js",
+			"language": "javascript"
+		},
+		{
+			"code": "",
+			"label": "index.html",
+			"language": "html"
+		}
+	],
+	"componentsConfig": {
+		"AAA-canvas": [
+			{
+				"asset": {
+					"id": 28162,
+					"name": "amaze.gif",
+					"description": "",
+					"files": [
+						{
+							"id": 3257,
+							"file": "https://saubicontent.blob.core.windows.net/assets/user/21/assets/amaze_gW7sTtX.gif?se=2025-11-20T15%3A19%3A58Z&sp=r&sv=2023-01-03&sr=b&sig=OHLiszDOFrXc63CJHkf1cw0/IatxwRtb6DNXnPXVf9w%3D",
+							"type": "IMAGE",
+							"file_url": ""
+						}
+					],
+					"thumbnail": "https://saubicontent.blob.core.windows.net/assets/user/21/thumbnails/amaze_gW7sTtX_UDXa1H5.gif?se=2025-11-20T15%3A19%3A58Z&sp=r&sv=2023-01-03&sr=b&sig=21KkqZLV%2BYbhNmPNX4W5ciGaGbVeSUI%2B9WoiChx2iQU%3D",
+					"thumbnail_file": 3257,
+					"format": "GIF",
+					"type": "IMAGE",
+					"size": 43450,
+					"status": "READY",
+					"created_at": "2025-11-17T15:44:25.566265Z",
+					"created_by": {
+						"id": 21,
+						"name": "SuperAdmin",
+						"surname": "SpaceDev"
+					},
+					"favorited": false,
+					"can_view_orgs": [],
+					"can_view_users": [],
+					"file_path": "user/21/assets/amaze_gW7sTtX.gif",
+					"can_edit_orgs": [],
+					"can_edit_users": [],
+					"downloaded": [],
+					"warnings": [],
+					"organization": 4,
+					"tags": [
+						{
+							"id": 162,
+							"name": "art"
+						},
+						{
+							"id": 431,
+							"name": "graphics"
+						},
+						{
+							"id": 751,
+							"name": "graphic design"
+						},
+						{
+							"id": 374,
+							"name": "clipart"
+						},
+						{
+							"id": 375,
+							"name": "animated cartoon"
+						},
+						{
+							"id": 378,
+							"name": "cartoon"
+						},
+						{
+							"id": 379,
+							"name": "illustration"
+						},
+						{
+							"id": 413,
+							"name": "drawing"
+						},
+						{
+							"id": 414,
+							"name": "sketch"
+						},
+						{
+							"id": 415,
+							"name": "child art"
+						}
+					],
+					"collectionAssets": [28163],
+					"created_by_id": 21
+				},
+				"componentInfo": {
+					"componentType": "VIDEO_IMAGE",
+					"width": 7680,
+					"zIndex": 0,
+					"componentCSS": {
+						"userSelect": "none",
+						"height": 2160,
+						"width": 7680,
+						"position": "absolute",
+						"zIndex": 0,
+						"cursor": "drag",
+						"top": 0,
+						"left": 0,
+						"transform": "none"
+					},
+					"styleCSS": {
+						"cursor": "drag",
+						"objectFit": "cover"
+					},
+					"containerStyleCSS": {
+						"height": "100%",
+						"width": "100%",
+						"position": "relative"
+					},
+					"height": 2160,
+					"settings": {
+						"trim": [0, 0],
+						"isAutoplay": true,
+						"isMute": false,
+						"isLoop": false,
+						"volume": 100,
+						"showControls": false,
+						"preventClick": true
+					},
+					"isMirrored": false,
+					"key": "AAA-canvas-AAA-image",
+					"animations": []
+				}
+			}
+		],
+		"AAB-canvas": [
+			{
+				"asset": {
+					"id": 26822,
+					"name": "2963870-uhd_3840_2160_25fps.mp4",
+					"description": "",
+					"files": [
+						{
+							"id": 2402,
+							"file": "https://saubicontent.blob.core.windows.net/assets/user/21/assets/2963870-uhd_3840_2160_25fps.mp4?se=2025-11-20T15%3A20%3A08Z&sp=r&sv=2023-01-03&sr=b&sig=taJZmRB2cF3xVDjPUgeiQaA1wRsoheyNVhwZs0Gs75g%3D",
+							"type": "VIDEO",
+							"file_url": ""
+						}
+					],
+					"thumbnail": "https://saubicontent.blob.core.windows.net/assets/user/21/thumbnails/2963870-uhd_3840_2160_25fps_SM2pD0I.jpeg?se=2025-11-20T15%3A20%3A08Z&sp=r&sv=2023-01-03&sr=b&sig=hgsCnqK%2BEid0MheoABHCr04wuWRg%2BGrsx2kdTYeLa6M%3D",
+					"thumbnail_file": 2402,
+					"format": "MP4",
+					"type": "VIDEO",
+					"size": 93265372,
+					"status": "READY",
+					"created_at": "2025-04-08T19:48:00.480111Z",
+					"created_by": {
+						"id": 21,
+						"name": "SuperAdmin",
+						"surname": "SpaceDev"
+					},
+					"favorited": false,
+					"can_view_orgs": [],
+					"can_view_users": [],
+					"file_path": "user/21/assets/2963870-uhd_3840_2160_25fps.mp4",
+					"can_edit_orgs": [],
+					"can_edit_users": [],
+					"downloaded": [],
+					"warnings": [],
+					"organization": 4,
+					"tags": [
+						{
+							"id": 1193,
+							"name": "ferris wheel"
+						},
+						{
+							"id": 1194,
+							"name": "tourist attraction"
+						},
+						{
+							"id": 494,
+							"name": "light"
+						},
+						{
+							"id": 335,
+							"name": "night"
+						},
+						{
+							"id": 341,
+							"name": "outdoor"
+						},
+						{
+							"id": 342,
+							"name": "sky"
+						}
+					],
+					"collectionAssets": [26824],
+					"created_by_id": 21
+				},
+				"componentInfo": {
+					"componentType": "VIDEO_IMAGE",
+					"width": 1066.3157894736842,
+					"zIndex": 0,
+					"componentCSS": {
+						"userSelect": "none",
+						"height": 538.9473684210526,
+						"width": 1066.3157894736842,
+						"position": "absolute",
+						"zIndex": 0,
+						"cursor": "drag",
+						"top": 201.0540279605263,
+						"left": 329.47162828947376
+					},
+					"styleCSS": {
+						"cursor": "drag",
+						"objectFit": "cover"
+					},
+					"containerStyleCSS": {
+						"height": "100%",
+						"width": "100%",
+						"position": "relative"
+					},
+					"height": 538.9473684210526,
+					"settings": {
+						"trim": [0, 30.441667],
+						"isAutoplay": true,
+						"isMute": false,
+						"isLoop": false,
+						"volume": 100,
+						"showControls": false,
+						"preventClick": true
+					},
+					"isMirrored": false,
+					"key": "AAB-canvas-AAA-video",
+					"animations": [
+						{
+							"name": "Slide In",
+							"type": "slideIn",
+							"parameters": {
+								"duration": 3000,
+								"easing": "cubic-bezier(0.5, 0, 0, 1)",
+								"slideBy": 1200,
+								"slideDirection": "right"
+							},
+							"isGrouped": false,
+							"subAnimations": [],
+							"trigger": {
+								"condition": {
+									"value": "On canvas start",
+									"label": "On canvas start",
+									"input": ""
+								},
+								"element": {
+									"id": "",
+									"type": "canvas",
+									"value": ""
+								}
+							},
+							"creationStatus": "created",
+							"id": "anim_1763479377753_k66t4y54v",
+							"elementId": "AAB-canvas-AAA-video",
+							"canvasId": "AAB-canvas"
+						}
+					]
+				}
+			},
+			{
+				"componentInfo": {
+					"componentType": "TEXT",
+					"width": 826.3157894736842,
+					"zIndex": 1,
+					"componentCSS": {
+						"width": 826.3157894736842,
+						"height": 247.36842105263156,
+						"userSelect": "none",
+						"position": "absolute",
+						"overflow": "hidden",
+						"cursor": "drag",
+						"top": 894.7370000000001,
+						"left": 556.3200000000002,
+						"zIndex": 1
+					},
+					"styleCSS": {
+						"color": "#ff0000",
+						"fontFamily": "monospace",
+						"fontSize": 160,
+						"fontWeight": "normal",
+						"fontStyle": "normal",
+						"textDecoration": "none",
+						"textAlign": "left",
+						"whiteSpace": "pre-wrap"
+					},
+					"height": 247.36842105263156,
+					"textValue": "Un texto ",
+					"isUppercase": false,
+					"color": "#ff0000",
+					"key": "AAB-canvas-AAC-assetText",
+					"animations": []
+				}
+			},
+			{
+				"asset": {
+					"id": 27129,
+					"name": "73 BPM Beat.mp3",
+					"description": "",
+					"files": [
+						{
+							"id": 2567,
+							"file": "https://saubicontent.blob.core.windows.net/assets/user/21/assets/73_BPM_Beat.mp3?se=2025-11-20T15%3A20%3A53Z&sp=r&sv=2023-01-03&sr=b&sig=P/lIE5XV4qGgmPo4MqOuUJ0u8%2BSJoZ9GpUHngZOgfQw%3D",
+							"type": "AUDIO",
+							"file_url": ""
+						}
+					],
+					"thumbnail": "",
+					"thumbnail_file": null,
+					"format": "MP3",
+					"type": "AUDIO",
+					"size": 409344,
+					"status": "READY",
+					"created_at": "2025-05-20T18:40:22.300638Z",
+					"created_by": {
+						"id": 21,
+						"name": "SuperAdmin",
+						"surname": "SpaceDev"
+					},
+					"favorited": false,
+					"can_view_orgs": [],
+					"can_view_users": [],
+					"file_path": "user/21/assets/73_BPM_Beat.mp3",
+					"can_edit_orgs": [],
+					"can_edit_users": [],
+					"downloaded": [
+						{
+							"id": 2,
+							"name": "Space HQ"
+						}
+					],
+					"warnings": [],
+					"organization": 4,
+					"tags": [],
+					"collectionAssets": [
+						26925, 27131, 27139, 27132, 27133, 27134, 27135, 27136, 27137,
+						27138, 27213, 27423, 27470, 27557, 27558, 27559, 27547, 27555,
+						27556, 27572
+					],
+					"thumbnail_path": "",
+					"created_by_id": 21
+				},
+				"componentInfo": {
+					"componentType": "AUDIO",
+					"width": 200,
+					"zIndex": 2,
+					"componentCSS": {
+						"userSelect": "none",
+						"height": "max-content",
+						"width": 200,
+						"position": "absolute",
+						"zIndex": 2,
+						"cursor": "drag",
+						"top": 958.948396381579,
+						"left": 2592.629523026316
+					},
+					"settings": {
+						"trim": [0, 12.792],
+						"isAutoplay": true,
+						"isMute": false,
+						"isLoop": false,
+						"volume": 100,
+						"showControls": false,
+						"preventClick": true
+					},
+					"key": "AAB-canvas-AAD-assetaudio",
+					"animations": []
+				}
+			}
+		],
+		"AAC-canvas": [
+			{
+				"componentInfo": {
+					"componentType": "UBIAPP",
+					"width": 1652.6315789473683,
+					"zIndex": 0,
+					"componentCSS": {
+						"top": -5.263656250000054,
+						"left": -0.00010855263144549099,
+						"width": 1652.6315789473683,
+						"height": 905.2631578947369,
+						"userSelect": "none",
+						"position": "absolute",
+						"cursor": "drag",
+						"zIndex": 0
+					},
+					"height": 905.2631578947369,
+					"isMirrored": false,
+					"key": "AAC-canvas-AAA-ubiapp",
+					"animations": [
+						{
+							"name": "Logo Particles",
+							"type": "move",
+							"parameters": {
+								"duration": 800,
+								"easing": "cubic-bezier(0.5, 0, 0, 1)",
+								"moveX": 100,
+								"moveY": 0
+							},
+							"isGrouped": true,
+							"subAnimations": [
+								{
+									"id": "sub-custom-move-1763479434323-0.9337016790039172",
+									"type": "move",
+									"parameters": {
+										"duration": 800,
+										"easing": "cubic-bezier(0.5, 0, 0, 1)",
+										"moveX": 3172.4443319838056,
+										"moveY": 640.4605263157894
+									}
+								},
+								{
+									"id": "sub-custom-scale-1763479434323-0.8598372490448648",
+									"type": "scale",
+									"parameters": {
+										"duration": 800,
+										"easing": "cubic-bezier(0.5, 0, 0, 1)",
+										"scale": 2.37
+									}
+								}
+							],
+							"trigger": {
+								"condition": {
+									"value": "On keydown",
+									"label": "On keydown",
+									"input": "q"
+								},
+								"element": {
+									"id": "",
+									"type": "canvas",
+									"value": ""
+								}
+							},
+							"creationStatus": "created",
+							"id": "anim_1763479480615_dyjwshe66",
+							"elementId": "AAC-canvas-AAA-ubiapp",
+							"canvasId": "AAC-canvas"
+						}
+					]
+				},
+				"ubiappData": {
+					"ubiapp": {
+						"id": 1803,
+						"name": "Logo Particles",
+						"tags": [],
+						"price": 0,
+						"description": "",
+						"can_view_orgs": [
+							{
+								"id": 4,
+								"name": "Private Spacedev"
+							}
+						],
+						"can_view_users": [],
+						"can_edit_users": [],
+						"can_copy_users": [],
+						"can_edit_orgs": [],
+						"created_by": {
+							"id": 57,
+							"name": "Ubicuity",
+							"surname": "Corp."
+						},
+						"warnings": [],
+						"downloaded": [],
+						"settings": [
+							{
+								"type": "Slider",
+								"name": "Horizontal Number of Particles",
+								"default": {
+									"min": 50,
+									"max": 2000,
+									"default": 256
+								}
+							},
+							{
+								"type": "Slider",
+								"name": "Movement Factor",
+								"default": {
+									"min": 0,
+									"max": 100,
+									"default": 5
+								}
+							},
+							{
+								"type": "Slider",
+								"name": "Pointer Radius",
+								"default": {
+									"min": 0,
+									"max": 100,
+									"default": 3
+								}
+							},
+							{
+								"type": "Slider",
+								"name": "Pointer Strength",
+								"default": {
+									"min": 0,
+									"max": 300,
+									"default": 30
+								}
+							},
+							{
+								"type": "Slider",
+								"name": "Spring Constant",
+								"default": {
+									"min": 0,
+									"max": 50,
+									"default": 10
+								}
+							},
+							{
+								"type": "Slider",
+								"name": "Logo Size",
+								"default": {
+									"min": 0,
+									"max": 100,
+									"default": 10
+								}
+							},
+							{
+								"type": "Slider",
+								"name": "Particle Size",
+								"default": {
+									"min": 1,
+									"max": 100,
+									"default": 10
+								}
+							},
+							{
+								"type": "Switch",
+								"name": "black transparent",
+								"default": {
+									"name": "black transparent",
+									"default": false
+								}
+							}
+						],
+						"status": "READY",
+						"organization": {
+							"id": 2,
+							"name": "Ubicuity Europe"
+						},
+						"updated_at": "2025-10-08T22:43:10.158333Z",
+						"appcode": {
+							"id": 1293,
+							"name": "Logo Particles",
+							"can_view_users": [],
+							"can_view_orgs": [
+								{
+									"id": 4,
+									"name": "Private Spacedev"
+								}
+							],
+							"can_edit_orgs": [],
+							"can_edit_users": [],
+							"settings_default": [
+								{
+									"type": "Slider",
+									"name": "Horizontal Number of Particles",
+									"default": {
+										"min": 50,
+										"max": 2000,
+										"default": 256
+									}
+								},
+								{
+									"type": "Slider",
+									"name": "Movement Factor",
+									"default": {
+										"min": 0,
+										"max": 100,
+										"default": 5
+									}
+								},
+								{
+									"type": "Slider",
+									"name": "Pointer Radius",
+									"default": {
+										"min": 0,
+										"max": 100,
+										"default": 3
+									}
+								},
+								{
+									"type": "Slider",
+									"name": "Pointer Strength",
+									"default": {
+										"min": 0,
+										"max": 300,
+										"default": 30
+									}
+								},
+								{
+									"type": "Slider",
+									"name": "Spring Constant",
+									"default": {
+										"min": 0,
+										"max": 50,
+										"default": 10
+									}
+								},
+								{
+									"type": "Slider",
+									"name": "Logo Size",
+									"default": {
+										"min": 0,
+										"max": 100,
+										"default": 10
+									}
+								},
+								{
+									"type": "Slider",
+									"name": "Particle Size",
+									"default": {
+										"min": 1,
+										"max": 100,
+										"default": 10
+									}
+								},
+								{
+									"type": "Switch",
+									"name": "black transparent",
+									"default": {
+										"name": "black transparent",
+										"default": false
+									}
+								}
+							],
+							"created_by": 57,
+							"editing_tools": []
+						},
+						"favorited": false,
+						"thumbnail": "https://saubicontent.blob.core.windows.net/ubiapps/ubiapp-1803/thumbnail/logo-p.jpg?se=2025-11-20T15%3A21%3A02Z&sp=r&sv=2023-01-03&sr=b&sig=Ez9B9dAmZXJVkz4VKbN74FRBX33eaSFlI1nxea3GXQw%3D",
+						"original": true,
+						"configurable": true,
+						"template": false
+					},
+					"settings_default": [
+						{
+							"type": "Slider",
+							"name": "Horizontal Number of Particles",
+							"default": {
+								"min": 50,
+								"max": 2000,
+								"default": 256
+							}
+						},
+						{
+							"type": "Slider",
+							"name": "Movement Factor",
+							"default": {
+								"min": 0,
+								"max": 100,
+								"default": 5
+							}
+						},
+						{
+							"type": "Slider",
+							"name": "Pointer Radius",
+							"default": {
+								"min": 0,
+								"max": 100,
+								"default": 3
+							}
+						},
+						{
+							"type": "Slider",
+							"name": "Pointer Strength",
+							"default": {
+								"min": 0,
+								"max": 300,
+								"default": 30
+							}
+						},
+						{
+							"type": "Slider",
+							"name": "Spring Constant",
+							"default": {
+								"min": 0,
+								"max": 50,
+								"default": 10
+							}
+						},
+						{
+							"type": "Slider",
+							"name": "Logo Size",
+							"default": {
+								"min": 0,
+								"max": 100,
+								"default": 10
+							}
+						},
+						{
+							"type": "Slider",
+							"name": "Particle Size",
+							"default": {
+								"min": 1,
+								"max": 100,
+								"default": 10
+							}
+						},
+						{
+							"type": "Switch",
+							"name": "black transparent",
+							"default": {
+								"name": "black transparent",
+								"default": false
+							}
+						}
+					]
+				}
+			},
+			{
+				"componentInfo": {
+					"componentType": "UBIAPP",
+					"width": 1942.1052631578948,
+					"zIndex": 1,
+					"componentCSS": {
+						"top": 927.3690490131579,
+						"left": 5739.993786184212,
+						"width": 1942.1052631578948,
+						"height": 1231.578947368421,
+						"userSelect": "none",
+						"position": "absolute",
+						"cursor": "drag",
+						"zIndex": 1
+					},
+					"height": 1231.578947368421,
+					"isMirrored": false,
+					"key": "AAC-canvas-AAB-ubiapp",
+					"animations": []
+				},
+				"ubiappData": {
+					"ubiapp": {
+						"id": 1282,
+						"name": "Youtube",
+						"tags": [],
+						"price": 0,
+						"description": "",
+						"can_view_orgs": [
+							{
+								"id": 4,
+								"name": "Private Spacedev"
+							}
+						],
+						"can_view_users": [],
+						"can_edit_users": [],
+						"can_copy_users": [],
+						"can_edit_orgs": [],
+						"created_by": {
+							"id": 57,
+							"name": "Ubicuity",
+							"surname": "Corp."
+						},
+						"warnings": [],
+						"downloaded": [],
+						"settings": [
+							{
+								"type": "Text Field",
+								"name": "url",
+								"default": "https://www.youtube.com/watch?v=3YTohytF9oE"
+							},
+							{
+								"type": "Switch",
+								"name": "mute",
+								"default": {
+									"name": "mute",
+									"default": false
+								}
+							},
+							{
+								"type": "Switch",
+								"name": "loop",
+								"default": {
+									"name": "loop",
+									"default": true
+								}
+							},
+							{
+								"type": "Switch",
+								"name": "playlist",
+								"default": {
+									"name": "playlist",
+									"default": false
+								}
+							},
+							{
+								"type": "Switch",
+								"name": "autoplay",
+								"default": {
+									"name": "autoplay",
+									"default": true
+								}
+							},
+							{
+								"type": "Switch",
+								"name": "controls",
+								"default": {
+									"name": "controls",
+									"default": false
+								}
+							},
+							{
+								"type": "Text Field",
+								"name": "width",
+								"default": "100%"
+							},
+							{
+								"type": "Text Field",
+								"name": "top",
+								"default": "0%"
+							},
+							{
+								"type": "Text Field",
+								"name": "left",
+								"default": "0%"
+							},
+							{
+								"type": "Text Field",
+								"name": "height",
+								"default": "100%"
+							}
+						],
+						"status": "READY",
+						"organization": {
+							"id": 2,
+							"name": "Ubicuity Europe"
+						},
+						"updated_at": "2025-11-03T19:22:40.767820Z",
+						"appcode": {
+							"id": 955,
+							"name": "Youtube",
+							"can_view_users": [],
+							"can_view_orgs": [
+								{
+									"id": 4,
+									"name": "Private Spacedev"
+								}
+							],
+							"can_edit_orgs": [],
+							"can_edit_users": [],
+							"settings_default": [
+								{
+									"type": "Text Field",
+									"name": "url",
+									"default": "https://www.youtube.com/watch?v=3YTohytF9oE"
+								},
+								{
+									"type": "Switch",
+									"name": "mute",
+									"default": {
+										"name": "mute",
+										"default": false
+									}
+								},
+								{
+									"type": "Switch",
+									"name": "loop",
+									"default": {
+										"name": "loop",
+										"default": true
+									}
+								},
+								{
+									"type": "Switch",
+									"name": "playlist",
+									"default": {
+										"name": "playlist",
+										"default": false
+									}
+								},
+								{
+									"type": "Switch",
+									"name": "autoplay",
+									"default": {
+										"name": "autoplay",
+										"default": true
+									}
+								},
+								{
+									"type": "Switch",
+									"name": "controls",
+									"default": {
+										"name": "controls",
+										"default": false
+									}
+								},
+								{
+									"type": "Text Field",
+									"name": "width",
+									"default": "100%"
+								},
+								{
+									"type": "Text Field",
+									"name": "top",
+									"default": "0%"
+								},
+								{
+									"type": "Text Field",
+									"name": "left",
+									"default": "0%"
+								},
+								{
+									"type": "Text Field",
+									"name": "height",
+									"default": "100%"
+								}
+							],
+							"created_by": 57,
+							"editing_tools": []
+						},
+						"favorited": false,
+						"thumbnail": "https://saubicontent.blob.core.windows.net/ubiapps/ubiapp-1282/thumbnail/Youtube.png?se=2025-11-20T15%3A21%3A02Z&sp=r&sv=2023-01-03&sr=b&sig=gtpeA2U3uySrEiDToX1pXdzX%2BcCkxdE5Iw7J4WpiVQA%3D",
+						"original": true,
+						"configurable": true,
+						"template": false
+					},
+					"settings_default": [
+						{
+							"type": "Text Field",
+							"name": "url",
+							"default": "https://www.youtube.com/watch?v=3YTohytF9oE"
+						},
+						{
+							"type": "Switch",
+							"name": "mute",
+							"default": {
+								"name": "mute",
+								"default": false
+							}
+						},
+						{
+							"type": "Switch",
+							"name": "loop",
+							"default": {
+								"name": "loop",
+								"default": true
+							}
+						},
+						{
+							"type": "Switch",
+							"name": "playlist",
+							"default": {
+								"name": "playlist",
+								"default": false
+							}
+						},
+						{
+							"type": "Switch",
+							"name": "autoplay",
+							"default": {
+								"name": "autoplay",
+								"default": true
+							}
+						},
+						{
+							"type": "Switch",
+							"name": "controls",
+							"default": {
+								"name": "controls",
+								"default": false
+							}
+						},
+						{
+							"type": "Text Field",
+							"name": "width",
+							"default": "100%"
+						},
+						{
+							"type": "Text Field",
+							"name": "top",
+							"default": "0%"
+						},
+						{
+							"type": "Text Field",
+							"name": "left",
+							"default": "0%"
+						},
+						{
+							"type": "Text Field",
+							"name": "height",
+							"default": "100%"
+						}
+					],
+					"ubiappToCompare": {
+						"id": 1282,
+						"name": "Youtube",
+						"tags": [],
+						"price": 0,
+						"description": "",
+						"can_view_orgs": [
+							{
+								"id": 4,
+								"name": "Private Spacedev"
+							}
+						],
+						"can_view_users": [],
+						"can_edit_users": [],
+						"can_copy_users": [],
+						"can_edit_orgs": [],
+						"created_by": {
+							"id": 57,
+							"name": "Ubicuity",
+							"surname": "Corp."
+						},
+						"warnings": [],
+						"downloaded": [],
+						"settings": [
+							{
+								"type": "Text Field",
+								"name": "url",
+								"default": "https://www.youtube.com/watch?v=3YTohytF9oE"
+							},
+							{
+								"type": "Switch",
+								"name": "mute",
+								"default": {
+									"name": "mute",
+									"default": false
+								}
+							},
+							{
+								"type": "Switch",
+								"name": "loop",
+								"default": {
+									"name": "loop",
+									"default": true
+								}
+							},
+							{
+								"type": "Switch",
+								"name": "playlist",
+								"default": {
+									"name": "playlist",
+									"default": false
+								}
+							},
+							{
+								"type": "Switch",
+								"name": "autoplay",
+								"default": {
+									"name": "autoplay",
+									"default": true
+								}
+							},
+							{
+								"type": "Switch",
+								"name": "controls",
+								"default": {
+									"name": "controls",
+									"default": false
+								}
+							},
+							{
+								"type": "Text Field",
+								"name": "width",
+								"default": "100%"
+							},
+							{
+								"type": "Text Field",
+								"name": "top",
+								"default": "0%"
+							},
+							{
+								"type": "Text Field",
+								"name": "left",
+								"default": "0%"
+							},
+							{
+								"type": "Text Field",
+								"name": "height",
+								"default": "100%"
+							}
+						],
+						"status": "READY",
+						"organization": {
+							"id": 2,
+							"name": "Ubicuity Europe"
+						},
+						"updated_at": "2025-11-03T19:22:40.767820Z",
+						"appcode": {
+							"id": 955,
+							"name": "Youtube",
+							"can_view_users": [],
+							"can_view_orgs": [
+								{
+									"id": 4,
+									"name": "Private Spacedev"
+								}
+							],
+							"can_edit_orgs": [],
+							"can_edit_users": [],
+							"settings_default": [
+								{
+									"type": "Text Field",
+									"name": "url",
+									"default": "https://www.youtube.com/watch?v=3YTohytF9oE"
+								},
+								{
+									"type": "Switch",
+									"name": "mute",
+									"default": {
+										"name": "mute",
+										"default": false
+									}
+								},
+								{
+									"type": "Switch",
+									"name": "loop",
+									"default": {
+										"name": "loop",
+										"default": true
+									}
+								},
+								{
+									"type": "Switch",
+									"name": "playlist",
+									"default": {
+										"name": "playlist",
+										"default": false
+									}
+								},
+								{
+									"type": "Switch",
+									"name": "autoplay",
+									"default": {
+										"name": "autoplay",
+										"default": true
+									}
+								},
+								{
+									"type": "Switch",
+									"name": "controls",
+									"default": {
+										"name": "controls",
+										"default": false
+									}
+								},
+								{
+									"type": "Text Field",
+									"name": "width",
+									"default": "100%"
+								},
+								{
+									"type": "Text Field",
+									"name": "top",
+									"default": "0%"
+								},
+								{
+									"type": "Text Field",
+									"name": "left",
+									"default": "0%"
+								},
+								{
+									"type": "Text Field",
+									"name": "height",
+									"default": "100%"
+								}
+							],
+							"created_by": 57,
+							"editing_tools": []
+						},
+						"favorited": false,
+						"thumbnail": "https://saubicontent.blob.core.windows.net/ubiapps/ubiapp-1282/thumbnail/Youtube.png?se=2025-11-20T15%3A21%3A02Z&sp=r&sv=2023-01-03&sr=b&sig=gtpeA2U3uySrEiDToX1pXdzX%2BcCkxdE5Iw7J4WpiVQA%3D",
+						"original": true,
+						"configurable": true,
+						"template": false
+					}
+				}
+			}
+		]
+	},
+	"canvasIdLettersRef": 4
+}
